@@ -53,7 +53,7 @@
 <text x="142.66666666666669" y="395" class="muted">UI 35%</text>
 <text x="257.33333333333337" y="395" class="muted">Systems 20%</text>
 <text x="28" y="434" class="label">Activity</text>
-<text x="372" y="434" class="muted" text-anchor="end">1,505 contributions / 52 weeks</text>
+<text x="372" y="434" class="muted" text-anchor="end">1,504 contributions / 52 weeks</text>
 <rect x="28.00" y="508.00" width="3.62" height="2.00" rx="1" fill="var(--c1)" opacity="0.28"/>
 <rect x="34.62" y="458.53" width="3.62" height="51.47" rx="1" fill="var(--c1)" opacity="0.85"/>
 <rect x="41.23" y="497.05" width="3.62" height="12.95" rx="1" fill="var(--c1)" opacity="0.85"/>
